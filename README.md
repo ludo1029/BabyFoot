@@ -1,29 +1,29 @@
-# ⚽ Joueur de Baby-Foot – Modélisation CAO & Impression 3D
+# ⚽ Foosball Player – CAD Modeling & 3D Printing
 
-Ce dépôt contient les fichiers de conception assistée par ordinateur (CAO/CAD) ainsi que les fichiers prêts pour l'impression 3D d'un **joueur de baby-foot de remplacement**. Ce projet a été réalisé dans le but de réparer un baby-foot endommagé en reproduisant *(très librement)* la pièce d'origine.
-
----
-
-## 📋 Aperçu du projet
-
-- **Objectif :** Remplacer un joueur de baby-foot cassé en concevant une pièce sur mesure robuste, fonctionnelle et légèrement personnalisée.
-- **Méthode :**
-  - **Joueur 67 :** Réalisé par un ami en reprenant un fichier `.step` existant et en le modifiant pour lui ajouter des attributs très généreux (une grosse bite et un gros cul, pour intimider l'adversaire).
-  - **Joueur 69 :** Modélisé entièrement par mes soins à partir de la prise de côtes sur une pièce intacte (pied à coulisse), en version punk prêt à en découdre : avec une crête, un doigt d'honneur et un couteau.
-- **Compatibilité :** Barres de baby-foot standard de diamètre `Ø 16 mm`
+This repository contains the Computer-Aided Design (CAD) files as well as the 3D-print-ready files for a **replacement foosball player**. This project was created to repair a damaged foosball table by *(very loosely)* replicating the original part.
 
 ---
 
-## 📸 Aperçu des modèles
+## 📋 Project Overview
 
-### Joueur 67 *(modifié depuis un fichier STEP – option gros attributs)*
+- **Goal:** Replace a broken foosball player by designing a sturdy, functional, and slightly customized replacement part.
+- **Method:**
+  - **Player 67:** Made by a friend by taking an existing `.step` file and modifying it to add very generous anatomical assets (a big dick and a big ass, to intimidate the opponent).
+  - **Player 69:** Modeled completely from scratch by me based on measurements taken from an intact player (using calipers), turned into a punk version ready to brawl: complete with a mohawk, a middle finger, and a knife.
+- **Compatibility:** Standard foosball rods with a diameter of `Ø 16 mm`
+
+---
+
+## 📸 Model Preview
+
+### Player 67 *(modified from a STEP file – generously endowed edition)*
 <p align="center">
-  <img src="joueur67%20face.jpeg" alt="Joueur 67 - Face" width="280" />
-  <img src="joueur67%20dos.jpeg" alt="Joueur 67 - Dos" width="280" />
+  <img src="joueur67%20face.jpeg" alt="Player 67 - Front" width="280" />
+  <img src="joueur67%20dos.jpeg" alt="Player 67 - Back" width="280" />
 </p>
 
-### Joueur 69 *(modélisé à partir des côtes – version punk armée)*
+### Player 69 *(modeled from measurements – armed punk edition)*
 <p align="center">
-  <img src="joueur69%20face.png" alt="Joueur 69 - Face" width="280" />
-  <img src="joueur69%20dos.png" alt="Joueur 69 - Dos" width="280" />
+  <img src="joueur69%20face.png" alt="Player 69 - Front" width="280" />
+  <img src="joueur69%20dos.png" alt="Player 69 - Back" width="280" />
 </p>
